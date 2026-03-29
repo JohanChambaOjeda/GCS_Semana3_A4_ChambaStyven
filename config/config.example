@@ -1,0 +1,6 @@
+APP_NAME=SistemaAcademico
+APP_ENV=production
+DB_HOST=127.0.0.1
+DB_DATABASE=academia_db
+SESSION_LIFETIME=480
+2FA_ENABLED=true
